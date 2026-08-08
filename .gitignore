@@ -1,0 +1,51 @@
+# ── Python ──
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ── Virtual Environment ──
+venv/
+env/
+.venv/
+
+# ── Environment Variables (secrets) ──
+.env
+.env.local
+.env.*.local
+
+# ── Data & Models (large files) ──
+data/raw/
+data/detections/
+data/features/
+data/aviary_config.json
+models/*.pkl
+models/*.pth
+models/*.tflite
+models/*.txt
+models/*.json
+submissions/
+
+# ── IDE / Editor ──
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ── Jupyter ──
+.ipynb_checkpoints/
+
+# ── Logs ──
+*.log
+
+pipeline_diagram.png
+technical_report.md 
+
+data/

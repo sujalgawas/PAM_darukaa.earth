@@ -1,0 +1,15 @@
+huggingface_hub
+datasets
+pandas
+numpy
+scikit-learn
+hdbscan
+birdnetlib
+scikit-maad
+soundfile
+scipy
+tqdm
+joblib
+aria-inference
+birdnet
+python-dotenv
